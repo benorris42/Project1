@@ -1,0 +1,75 @@
+/* Styling for webpage */
+body{
+    background: #2A7B9B;
+    background: radial-gradient(circle, rgba(42, 123, 155, 1) 74%, rgba(83, 237, 193, 1) 100%);
+    color: rgb(77, 2, 44);
+    font-size: 1rem;
+    font-family: "IBM Plex Mono", sans-serif;
+    text-align: center;
+}
+/* Justifying LIs to the left */
+.projects ul, .skills ul{
+    text-align: left;
+}
+/* Styling for Heading 1 */
+h1{
+    text-shadow: 9px 9px 4px rgba(194, 39, 155, 0.582);
+    font-size: 3rem;
+    font-family: "Bangers", fantasy, serif;
+    align-self: center;
+}
+/* Styling for Heading 2 */
+h2{
+    text-align: center;
+    text-shadow: 9px 9px 4px rgba(194, 39, 155, 0.582);
+    font-size: 2rem;
+    font-family: "Rye", serif;
+}
+/* centering h3s */
+h3{
+    text-align: center;
+}
+/* Styling for links */
+a{
+    text-decoration: none;
+    color: rgb(139, 34, 56);
+}
+/* Spacing header elements evenly */
+header {
+    display: flex;
+    justify-content: space-between;
+    height: 500px;
+}
+/* Setting profile img container size */
+.profile{
+width: 250px;
+height: 250px;
+}
+/* Adjusting image to fit container */
+.profile img{
+width: 100%;
+height: 100%;
+border-radius: 50%;
+object-fit: cover;
+object-position: 100% 100%;
+}
+/* Setting contact container to right of page and sizing text-box and aligning text left */
+.contact{
+    align-self: flex-end;
+    width: 350px;
+    text-align: left;
+}
+/* Making horizontal borders between sections */
+section{
+    border-top: 2px solid 
+}
+/* Setting form elements to the left with padding */
+form{
+    text-align: left;
+    padding-left: 50px;
+}
+/* Padding on table to make it more readable */
+table{
+    padding-top: 50px;
+    padding-bottom: 25px;
+}
